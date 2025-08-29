@@ -1,0 +1,307 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+header{
+    margin-left:50px;
+}
+
+.d1{
+    font-size:20px;
+    color:#453f57;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.sp1{
+    margin-top:-5px;
+    border:1px solid grey;
+    background-color:#ffffff;
+    color:red;
+    padding:10px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius:20px;
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+}
+
+nav{
+    margin-top:20px;
+    display:inline-flex;
+    justify-content: space-between;
+    gap:63vw;
+}
+
+.s1d1{
+    margin-top:55px;
+    font-size:50px;
+    color:#555555;
+    text-align:center;
+}
+
+.s1d2{
+    text-align: center;
+    padding:15px;
+    width:150px;
+    color:white;
+    background-color:red;
+    border-bottom-left-radius:30px;
+    border-bottom-right-radius:30px;
+    border-top-left-radius:30px;
+    border-top-right-radius:30px;
+    margin: auto;
+    margin-top:10px;
+}
+
+.im1{
+    margin-top:50px;
+    margin-left:200px;
+}
+
+.s1d3{
+    margin-top: 50px;
+    font-size:25px;
+    text-align: center;
+    color:#536d8a;
+}
+
+.s1d4{
+    margin-left:43%;
+    margin-top:20px;
+    display: inline-flex;
+    justify-content:space-between;
+    gap:30px; 
+}
+
+.s1d5{
+    margin-top:15px;
+    font-size:50px;
+    color:#555555;
+    text-align:center;
+}
+
+.s1d6{
+    height:80vh;
+}
+
+
+
+.s2d2{
+    margin-top:30px;
+    font-size:45px;
+    color:000000;
+}
+
+.s2d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s2d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+
+
+.s3d2{
+    margin-top:30px;
+    font-size:45px;
+    color:000000;
+}
+
+.s3d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s3d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+
+.s4d2{
+    margin-top:40px;
+    font-size:45px;
+    color:000000;
+}
+
+.s4d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s4d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+
+.s5d2{
+    margin-top:30px;
+    font-size:45px;
+    color:000000;
+}
+
+.s5d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s5d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+.s6d2{
+    margin-top:40px;
+    font-size:45px;
+    color:000000;
+}
+
+.s6d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s6d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+.s7d2{
+    margin-top:40px;
+    font-size:45px;
+    color:000000;
+}
+
+.s7d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s7d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+.s8d2{
+    margin-top:40px;
+    font-size:45px;
+    color:000000;
+}
+
+.s8d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s8d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+.s9d2{
+    margin-top:40px;
+    font-size:45px;
+    color:000000;
+}
+
+.s9d3{
+    margin-top:5px;
+    font-size:23px;
+}
+
+.s9d1{
+    margin-left:25vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+
+.s10d1{
+    text-align:center;
+    color:red;
+    font-size:20px;
+    margin-top: 30px;
+}
+
+.s10d2{
+    text-align:center;
+    color:#4f4f4f;
+    font-size:50px;
+    margin-top: 50px;
+}
+
+
+
+.s10d3{
+    text-align: center;
+    padding:15px;
+    width:150px;
+    color:white;
+    background-color:red;
+    border-bottom-left-radius:30px;
+    border-bottom-right-radius:30px;
+    border-top-left-radius:30px;
+    border-top-right-radius:30px;
+    margin: auto;
+    margin-top:20px;
+}
+
+.im3{
+    margin-left:47%;
+    margin-top:40px;
+}
+
+
+
+.s10d4{
+    display: inline-flex;
+    gap:10px;
+    margin-left:48vw;
+    margin-top:15px;
+    color:red;
+}
+
+
+
+.s10d5{
+    margin-left:37vw;
+    display: inline-flex;
+    justify-content: space-between;
+    gap:15px;
+    margin-top:20px;
+}
+
+
+.nv1{
+    color:#896d4f;
+    margin-top:30px;
+    margin-left:42%;
+}
+
+
+
+
+
+
